@@ -1,9 +1,9 @@
 pipeline {
     agent any
     stages {
-        stage('Main_branch') {
+        stage('Frontend_branch') {
             steps {
-               echo 'Hello from Main Branch'
+               echo 'Hello from Frontend Branch'
             }
         }
     }
